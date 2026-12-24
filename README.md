@@ -38,10 +38,6 @@ The application is built using Python's Tkinter library for the graphical interf
    python qr_generator.py
    ```
 
-## Requirements
-1. PyQRCode
-2. pypng
-
 ## How It Works
 
 1. The user enters text or a URL.
